@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "SenpaiClone",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
-    "version": "",
+    "ip": "NoviGrad.aternos.me",
+    "port": 43616,
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
@@ -20,19 +20,19 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "chalol78"
+      "password": "14840583"
     },
     "anti-afk": {
       "enabled": true,
       "sneak": true
     },
-    "chat-messages": {
+    "chat-messages": Senpai bhai ke saamne koi bol sakta hian kya? yahhh senpai bhaiiii {
       "enabled": true,
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
+        "SenpaiSpider is God Of Pvper",
+        "He is Goat OG!",
         "I like to play Minecraft!"
       ]
     },
@@ -69,8 +69,8 @@
     "auto-eat": true
   },
   "beds": {
-    "pick-up-day": false,
-    "place-night": false
+    "pick-up-day": true,
+    "place-night": true
   },
   "discord": {
     "enabled": false,
